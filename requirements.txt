@@ -1,0 +1,166 @@
+# MMB Jarvis - GOD MODE
+# Complete dependency list for all features
+
+# ============================================================
+# CORE DEPENDENCIES
+# ============================================================
+
+# Async framework
+asyncio-mqtt==0.16.1
+
+# Logging
+loguru==0.7.2
+
+# Data validation
+pydantic==2.6.1
+
+# HTTP client
+aiohttp==3.9.3
+
+# ============================================================
+# ADB & DEVICE COMMUNICATION
+# ============================================================
+
+# Pure Python ADB (10x faster than subprocess)
+pure-python-adb==0.3.0
+
+# Android UI automation
+uiautomator2==3.2.2
+
+# Screen mirroring
+scrcpy-client==0.3.0
+
+# ============================================================
+# AI & VOICE CONTROL
+# ============================================================
+
+# Voice recognition (local, fast)
+faster-whisper==0.10.0
+SpeechRecognition==3.10.4
+
+# Text-to-speech (Microsoft edge)
+edge-tts==6.1.9
+
+# Audio recording
+pyaudio==0.2.14
+
+# AI frameworks (optional — matches ai_brain imports)
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain>=0.2.0
+crewai>=0.22.0
+openai>=1.12.0
+
+# ============================================================
+# GUI
+# ============================================================
+
+# PyQt5 framework
+PyQt5==5.15.10
+PyQt5-sip==12.13.0
+PyQt5-tools==5.15.9.3.3
+
+# ============================================================
+# COMPUTER VISION
+# ============================================================
+
+# OpenCV (use one — contrib duplicates cv2 and bloats install)
+opencv-python==4.9.0.80
+
+# Image manipulation
+Pillow==10.2.0
+
+# Numerical operations
+numpy==1.26.3
+
+# ============================================================
+# HUMAN BEHAVIOR
+# ============================================================
+
+# Tweening for smooth animations
+pytweening==1.2.0
+
+# Mouse/keyboard control (optional)
+pyautogui==0.9.54
+
+# ============================================================
+# TASK QUEUE & DISTRIBUTED SYSTEMS
+# ============================================================
+
+# Redis for task queue
+redis==5.0.1
+
+# Celery for distributed tasks (optional)
+celery==5.3.6
+
+# ============================================================
+# UTILITIES
+# ============================================================
+
+# Date/time handling
+python-dateutil==2.8.2
+
+# uuid is in the Python standard library — do not pip install "uuid"
+
+# JSON handling (built-in)
+# csv handling (built-in)
+
+# ============================================================
+# PROXY & NETWORKING
+# ============================================================
+
+# Proxy verification
+requests==2.31.0
+
+# QR PNG for NekoBox scan import (nekobox_qr_from_proxy.py)
+qrcode==7.4.2
+
+# SOCKS5 proxy checker (proxy_checker_cleaner.py): pip install "requests[socks]" pysocks
+# Optional: rich aiohttp aiohttp-socks
+
+# Socket programming (built-in)
+# ftplib (built-in)
+
+# ============================================================
+# TESTING & DEVELOPMENT (Optional)
+# ============================================================
+
+# Unit testing
+pytest==8.0.0
+pytest-asyncio==0.23.5
+
+# Code coverage
+coverage==7.4.1
+
+# Code formatting
+black==24.2.0
+
+# Type checking
+mypy==1.8.0
+
+# ============================================================
+# INSTALLATION NOTES
+# ============================================================
+#
+# Quick install (essential only):
+# pip install -r requirements.txt
+#
+# Minimal install (core features only):
+# pip install pure-python-adb uiautomator2 PyQt5 loguru redis
+#
+# Full install (all features):
+# pip install -r requirements.txt
+#
+# Optional dependencies:
+# - AI features: langchain, crewai, openai
+# - Voice control: faster-whisper, edge-tts, pyaudio
+# - Computer vision: opencv-python, numpy
+# - Distributed: celery
+#
+# Note: Some packages may require additional system dependencies:
+# - PyAudio: Requires PortAudio (Windows: pre-built wheels available)
+# - OpenCV: Large package, may take time to download
+# - faster-whisper: Requires C++ build tools on Windows
+#
+# ============================================================

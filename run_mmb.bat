@@ -1,0 +1,6 @@
+@echo off
+REM Official launcher — UTF-8 avoids console issues with emoji logs
+set PYTHONUTF8=1
+cd /d "%~dp0"
+python main.py %*
+if errorlevel 1 pause

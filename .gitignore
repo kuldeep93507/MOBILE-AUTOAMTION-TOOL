@@ -1,0 +1,6 @@
+# Local proxy lists / QR output (never commit credentials)
+proxies.txt
+*_proxies*.txt
+nekobox_qr_out/
+proxy_audit_out/
+proxy_audit_tool/proxy_audit_out/
